@@ -1,0 +1,78 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Waypoint-based Path Following - Portfolio</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="wrapper">
+			<header id="header">
+				<div class="inner">
+					<a href="index.html" class="logo">
+						<span class="symbol"><img src="images/logo.svg" alt="" /></span><span class="title">MASACHI NAKAKITA</span>
+					</a>
+					<nav>
+						<ul>
+							<li><a href="#menu">Menu</a></li>
+						</ul>
+					</nav>
+				</div>
+			</header>
+
+			<nav id="menu">
+				<h2>Menu</h2>
+				<ul>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="waypoint-based-path-following.html">Waypoint-based Path Following</a></li>
+					<li><a href="behavior-tree-executive-control.html">Behavior Tree-based Executive Control</a></li>
+					<li><a href="ros2-control-based-mechanism-control.html">ros2_control-based Mechanism Control</a></li>
+					<li><a href="object-detection.html">Object Detection</a></li>
+				</ul>
+			</nav>
+
+			<div id="main">
+				<div class="inner">
+					<h1>Waypoint-based Path Following</h1>
+					<span class="image main"><img src="images/pic13.jpg" alt="Waypoint-based Path Following" /></span>
+					<p>This is the code for waypoint-based path following and mechanism control that I implemented for an autonomous robot at the F3RC (Eastern Japan Rookie Tournament) held in September 2025.</p>
+					<p>Our team finished in second place in the tournament.</p>
+					<p>This program is an autonomous control system for a competition robot developed using the Mbed framework. It combines waypoint-based navigation, PID control, CAN communication, and touch sensor feedback to perform multiple tasks automatically.</p>
+					<p>The robot follows a predefined sequence of map points using the SpeedRouteTracker library. At each waypoint, the desired position, orientation, and speed are specified. PID controllers are used to minimize position and heading errors, allowing the robot to move accurately along the planned path.</p>
+					<p>The robot communicates with other control boards through a CAN bus. It continuously receives odometry information, including its current position and orientation, and periodically sends target velocity commands to the motor controller. CAN communication is also used to send commands to the arm controller for operating the robot's manipulator.</p>
+					<p>Several touch sensors are installed on the robot to detect walls and objects. When the robot reaches specific waypoints, event functions are executed based on the sensor inputs. These events include wall alignment for bottle collection, sponge collection, box detection for object delivery, and final stopping. During these events, the robot temporarily overrides the normal path-following control and performs dedicated motion strategies using sensor feedback.</p>
+					<p>The program also includes safety features. If CAN communication is interrupted for more than 50 milliseconds, the robot immediately stops to prevent unintended motion. After communication is restored, normal operation resumes automatically.</p>
+					<p>Overall, this software integrates motion planning, PID-based trajectory tracking, sensor-based event handling, CAN communication, and arm control to enable fully autonomous operation of the competition robot.</p>
+					<p>F3RC homepage: <a href="https://f3rc-committee.org/" target="_blank" rel="noopener noreferrer">https://f3rc-committee.org/</a></p>
+				</div>
+			</div>
+
+			<footer id="footer">
+				<div class="inner">
+					<section>
+						<h2>Follow</h2>
+						<ul class="icons">
+							<li><a href="https://github.com/Masa1560" class="icon brands style2 fa-github"><span class="label">GitHub</span></a></li>
+							<li><a href="mailto:masachi2006@gmail.com" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
+						</ul>
+					</section>
+					<ul class="copyright">
+						<li>&copy; MASACHI NAKAKITA</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+					</ul>
+				</div>
+			</footer>
+		</div>
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
