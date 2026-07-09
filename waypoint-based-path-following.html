@@ -43,12 +43,12 @@
 					<h1>Waypoint-based Path Pursuit</h1>
 					<span class="image main"><img src="images/pic13.jpg" alt="Waypoint-based Path Pursuit" /></span>
 					<p>This is the code for waypoint-based path pursuit and mechanism control that I implemented for an autonomous robot at the F3RC (Eastern Japan Rookie Tournament) held in September 2025. Our team finished in second place in the tournament.</p>
-					<p>This program is an autonomous control system for a competition robot developed using the Mbed framework. It combines waypoint-based navigation, PID control, CAN communication, and touch sensor feedback to perform multiple tasks autonomously.</p>
+					<p>This code is an autonomous control system for a competition robot developed using the Mbed framework. It combines waypoint-based navigation, PID control, CAN communication, and touch sensor feedback to perform multiple tasks autonomously.</p>
 					<p>The robot follows a predefined sequence of waypoints. At each waypoint, the desired position, orientation, and speed are determined. PID controllers are used to minimize position and heading errors, allowing the robot to move accurately along the planned path.</p>
-					<p>Micro controllers communicate each other through CAN communication protocol. It continuously receives odometry information, including its current position and orientation, and periodically sends target velocity commands to the motor controller. CAN communication is also used to send commands to the arm controller for operating the robot's manipulator.</p>
-					<p>Several touch sensors are installed on the robot to detect walls and objects. When the robot reaches specific waypoints, event functions are executed based on the sensor inputs. These events include wall alignment for bottle collection, sponge collection, box detection for object delivery, and final stopping. During these events, the robot temporarily overrides the normal path-following control and performs dedicated motion strategies using sensor feedback.</p>
-					<p>The program also includes safety features. If CAN communication is interrupted for more than 50 milliseconds, the robot immediately stops to prevent unintended motion. After communication is restored, normal operation resumes automatically.</p>
-					<p>Overall, this software integrates motion planning, PID-based trajectory tracking, sensor-based event handling, CAN communication, and arm control to enable fully autonomous operation of the competition robot.</p>
+					<p>Within the robot, each microcontroller communicates using the CAN protocol. It continuously receives odometry information, including its current position and orientation, and periodically sends target velocity commands to the motor controller.</p>
+					<p>Several touch sensors are installed on the robot to detect walls and objects. When the robot reaches specific waypoints, event functions are executed based on the current sensor inputs.</p>
+					<p>The code also includes safety features. If CAN communication is interrupted for more than 50 milliseconds, the robot immediately stops to prevent unintended motion. After communication is restored, normal operation resumes.</p>
+					<p>Overall, this project integrates motion planning, PID-based trajectory tracking, sensor-based event handling, CAN communication, and arm control to enable fully autonomous operation of the competition robot.</p>
 					<p>F3RC homepage: <a href="https://f3rc-committee.org/" target="_blank" rel="noopener noreferrer">https://f3rc-committee.org/</a></p>
 				</div>
 			</div>
